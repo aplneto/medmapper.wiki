@@ -1,7 +1,7 @@
-[![home-icon]](/home "Página inicial")
+[![home-icon]](../wiki/home "Página inicial")
 ![readme.md]
 ![dev-team]
-![user]:
+![user]
 ![faq]
 
 <!-- imagens devem ser de 24px -->
