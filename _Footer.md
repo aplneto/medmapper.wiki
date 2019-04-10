@@ -1,4 +1,4 @@
-[![home-icon]](../home "Página inicial")
+[![home-icon]](/home "Página inicial")
 ![readme.md]
 ![dev-team]
 ![user]:
@@ -11,4 +11,4 @@
 [dev-team]: https://img.icons8.com/metro/24/000000/support.png
 [copyleft]: https://img.icons8.com/metro/24/000000/copyleft.png
 [user]: https://img.icons8.com/ios-glyphs/24/000000/user.png
-[faq]: https://img.icons8.com/ios/50/000000/help-filled.png
+[faq]: https://img.icons8.com/ios/24/000000/help-filled.png
