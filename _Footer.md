@@ -1,0 +1,14 @@
+[![home-icon]](../home "Página inicial")
+![readme.md]
+![dev-team]
+![user]:
+![faq]
+
+<!-- imagens devem ser de 24px -->
+
+[home-icon]: https://img.icons8.com/ios/24/000000/home-filled.png
+[readme.md]: https://img.icons8.com/metro/24/000000/about.png
+[dev-team]: https://img.icons8.com/metro/24/000000/support.png
+[copyleft]: https://img.icons8.com/metro/24/000000/copyleft.png
+[user]: https://img.icons8.com/ios-glyphs/24/000000/user.png
+[faq]: https://img.icons8.com/ios/50/000000/help-filled.png
