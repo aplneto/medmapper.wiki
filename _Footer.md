@@ -1,5 +1,5 @@
 [![home-icon]](../wiki/home "Página inicial")
-[![readme.md]](../../blob/master/README.md "README.md")
+[![readme.md]](../master/README.md "README.md")
 ![dev-team]
 ![user]
 ![faq]
