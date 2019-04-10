@@ -1,8 +1,8 @@
 [![home-icon]](../wiki/home "Página inicial")
 [![readme.md]](../blob/master/README.md "README.md")
-![dev-team]
-![user]
-![faq]
+[![dev-team]](../wiki/Dev-Team "Equipe de Desenvolvimento")
+![user](...wiki/usr-links "Links para o Usuário")
+![faq](../wiki/faq "Perguntas frequentes")
 
 <!-- imagens devem ser de 24px -->
 
